@@ -7,7 +7,7 @@ faintly smug alarm clock would send its owner at 5 A.M.
 import os
 
 # Final line: custody handover from the pillow, with the clock's one
-# enforcement tool (beeping) held in reserve. 99 characters, one period.
+# enforcement tool (beeping) held in reserve. 98 characters, one period.
 LINE = (
     "It's 5 a.m. Your pillow has released you into my custody, "
     "and resistance will be met with beeping."
